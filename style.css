@@ -1,0 +1,173 @@
+@import url("https://fonts.googleapis.com/css2?family=Asap&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  background: black;
+  overscroll-behavior-x: none;
+  overscroll-behavior-y: none;
+}
+body {
+  font-family: "Asap", sans-serif;
+  position: relative;
+  width: 100vw;
+  min-height: 100vh;
+  text-align: center;
+  overflow-x: hidden;
+  color: white;
+  font-size: 1.3rem;
+}
+
+canvas {
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  pointer-events: none;
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  /*
+  filter: drop-shadow(0 3px 1px pink);
+*/
+}
+
+p {
+  position: relative;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+main {
+  position: relative;
+}
+section {
+  position: relative;
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#arrow {
+  position: absolute;
+  bottom: 2vh;
+  left: 0;
+  right: 0;
+  font-size: 30vmin;
+  transform-origin: center center;
+  transform: rotate(90deg);
+  -webkit-animation: arrow 2s 0s ease infinite;
+          animation: arrow 2s 0s ease infinite;
+}
+@-webkit-keyframes arrow {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes arrow {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+h1 {
+  position: relative;
+  font-size: 8vw;
+  color: #fff;
+  font-weight: bold;
+  padding: 20px;
+  animation: fadeIn 3s ease-in-out;
+}
+
+h2 {
+  position: relative;
+  color: #fff;
+  font-size: 3vw;
+  font-style: italic;
+  text-shadow: 0 0 10px #ffb6c1;
+  margin-top: 1rem;
+  animation: float 6s ease-in-out infinite;
+}
+
+.love-blur {
+  display: inline-block;
+  background: rgba(255, 192, 203, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 20px;
+  font-size: 2rem;
+  max-width: 600px;
+  margin: 2rem auto;
+  box-shadow: 0 0 30px rgba(255, 182, 193, 0.5);
+  color: #fff;
+  font-style: italic;
+  line-height: 1.6;
+  border: 1px solid rgba(255, 182, 193, 0.4);
+  animation: glow 4s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(255, 182, 193, 0.5);
+  }
+  50% {
+  }
+}
+
+#downloadBtn {
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  font-size: 1.1rem;
+  background-color: deeppink;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-family: "Asap", sans-serif;
+  box-shadow: 0 0 15px rgba(220, 20, 60, 0.5);
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+#downloadBtn:hover {
+  background-color: #a40021;
+  transform: scale(1.05);
+}
