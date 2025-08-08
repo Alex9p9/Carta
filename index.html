@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Juntos por siempre</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+
+<main>
+  <section>
+    <div>
+      <h1>Para Ti</h1>
+      <canvas id="canvas"></canvas>
+      <h2>Te Amo!</h2>
+      <p id='arrow'>&raquo;</p>
+    </div>
+  </section>
+<section>
+  <div>
+    <div class="love-blur">
+      Cuanto más tiempo estoy contigo,<br> más te amo!
+      <br><br>
+      <a href="carta.pdf" download>
+        <button id="downloadBtn">Descargar carta 💌</button>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<script async src="https://ga.jspm.io/npm:es-module-shims@1.6.3/dist/es-module-shims.js" crossorigin="anonymous"></script>
+<script type="importmap">
+  {
+    "imports": {      
+      "three": "https://unpkg.com/three@0.154.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.154.0/examples/jsm/",
+      "three-mesh-bvh": "https://unpkg.com/three-mesh-bvh@0.6.0/build/index.module.js",
+      "three-bvh-csg": "https://unpkg.com/three-bvh-csg@0.0.7/build/index.module.js"
+    }
+  }
+</script>
+<!-- partial -->
+  <script type="module" src="./script.js"></script>
+
+</body>
+</html>
